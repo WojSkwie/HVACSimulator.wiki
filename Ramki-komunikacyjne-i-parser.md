@@ -1,0 +1,1 @@
+Opis komunikacji pomiędzy aplikacją a konwerterem.
